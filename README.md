@@ -104,7 +104,7 @@ Manage Jenkins → Plugins → Available → Select below listed → Install:
 - Nexus artifact uploader
 
 ---
-- Restar jenkins
+- Restart jenkins
 
   
 ### Step 5: Configure Global Tools in Jenkins
