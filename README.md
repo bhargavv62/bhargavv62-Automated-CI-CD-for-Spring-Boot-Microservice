@@ -137,6 +137,8 @@ Manage Jenkins → System → Amazon s3 profiles → Profile name: mybucket
 
 ### Step 7: Create Jenkins Pipeline Job
 
+Jnekins-pipeline  → https://github.com/bhargavv62/Automated-CI-CD-for-Spring-Boot-Microservice/blob/93b5734456b73c5f7a92c215a8f87482a1940df5/docker-pipeline%20%7B.txt
+
 New Item → Name: `mydeployment` → Pipeline → OK
 
 #### Pipeline Stages (Add one by one)
